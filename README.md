@@ -1,4 +1,4 @@
-# Experiment 3: Temperature and Humidity Monitoring Using DHT Sensor, Raspberry Pi 4 and ThingSpeak Cloud
+# Experiment ___: Temperature and Humidity Monitoring Using DHT Sensor, Raspberry Pi 4 and ThingSpeak Cloud
 ## Name:
 ## Reg No:
 # Aim
